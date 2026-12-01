@@ -1,0 +1,87 @@
+version: 1
+created: '2026-09-25'
+course: MEE2003
+course_title: Engineering Economics
+scope_file: scope/MEE2003-MTE-SCOPE.md
+hash_algorithm: sha256
+sources:
+  - path: question-papers/ECO_MTE_Sem-4_2023-24.pdf
+    role: direct_subject_analogue
+    event: F1
+    sha256: ec950f0ce9b46f92e3f749108fc31ef10eda90b34d9071e110ad52190fbf50a6
+  - path: question-papers/ECO_MTE_Sem-3_2025-26.pdf
+    role: direct_subject_analogue
+    event: F1
+    sha256: 8daf69f0c8e8492cea3c9913f944d5a12d0262340fa0643ffa18dd32f5dc0ec7
+  - path: question-papers/ECO_MTE_Sem-4_2025-26.pdf
+    role: direct_subject_analogue
+    event: F1
+    sha256: 63442f0364a29c4da5b2ee23a1bfaf52006d82bad272bdfd374d1a64b53a6bf2
+  - path: question-papers/ECO_MTE_Re-sess_Sem-3_2025-26.pdf
+    role: solved_twin
+    event: F2
+    sha256: 72773f54f0e75c22a7bde784e1a3a35d9cf8d7c275250c192b833033574cb2ba
+  - path: question-papers/ECO_MTE_Re-sess_Sem-4_2025-26.pdf
+    role: secondary_assessment
+    event: F2
+    sha256: 235fd375bfdf3e7ed86683525de89dd7eda6ed668bbe86e903916fb2254de71b
+  - path: question-papers/ECO_ETE_Sem-3_2025-26.pdf
+    role: secondary_assessment
+    event: F3
+    sha256: 11dacc5e3e21d6b3828a4ba677b37a5ab434af07ad78540d7ca7028ae0ab1430
+  - path: question-papers/ECO_ETE_Sem-4_2023-2024.pdf
+    role: secondary_assessment
+    event: F3
+    sha256: 23e6f2a66ea74e6cf228b33c3771fbcaeaf75d7a2ea91427175f598226bcf617
+  - path: question-papers/ECO_Make-up_Sem-3_2024-25.pdf
+    role: secondary_assessment
+    event: F3
+    sha256: d06d52b3e31948dd7c8c7373114b0f03fc3e32f3d75aaa64eaa6abf4bbc02cc6
+  - path: question-papers/ECO_Make-up_Sem-4_2023-24.pdf
+    role: secondary_assessment
+    event: F3
+    sha256: 801a359c6b367cf848347465d198e5b79768f3f8fa55d4c018c0fd2a757e5f7b
+  - path: converted-md/assignment1-zip.md
+    role: current_scope_bridge
+    event: CURRENT
+    sha256: 74a460f95651ba9829c12cd5606707a4b995ce806ce0dfa086f23b6b13db3a4d
+  - path: converted-md/engg-economics-lecture-1-july-2025.md
+    role: current_teaching
+    event: CURRENT
+    sha256: 7c902e00854ae03b1968b3749ec28c7c2079c8c8de8efc90f586320751a20392
+  - path: converted-md/engg-economics-lecture-2.md
+    role: teaching
+    event: ANALOGUE
+    sha256: bc5c356354d7ae88fd1d0987dde112c2b23dddd6b5e85e289202fdcb6a01ccc7
+  - path: converted-md/engg-economics-lecture-3-pdf.md
+    role: teaching
+    event: ANALOGUE
+    sha256: a3b9afa7840330a626dc692fd0a26e80fa8caed34253ef398e8098309c899658
+  - path: converted-md/engg-economics-lecture-4-5-pdf.md
+    role: teaching
+    event: ANALOGUE
+    sha256: da90b07b8901ba6a6e0a113eea415d91d9e54b821af2c68a6ca2821c41d93b8a
+  - path: converted-md/engg-economics-lecture-6-1-pdf.md
+    role: teaching
+    event: ANALOGUE
+    sha256: 99d756127226437e144244686d6e5f3447c8582562537171f63580d42b14f21f
+  - path: converted-md/decision-making-ppt-economics-l8-9.md
+    role: teaching
+    event: ANALOGUE
+    sha256: a5c1893858de45da5e3a424a772148cc865c194b30aed914e7bdfe3941614c69
+  - path: converted-md/estimation-and-its-types-l10-12-aug-2025.md
+    role: teaching
+    event: ANALOGUE
+    sha256: a51288bb08f6c435e3ed8d2ee86ff1e2d3418b21b5b93055e5b4fd246f8348af
+  - path: converted-md/engg-economics-lecture-13-pdf.md
+    role: teaching
+    event: ANALOGUE
+    sha256: 8c97ec179be050c49f11825853758ee91f52b056e0cff989dc706da528b34e04
+  - path: converted-md/engg-economics-lecture-npv-l14-17-pdf.md
+    role: teaching
+    event: ANALOGUE
+    sha256: bffba2c0cb08197ea45ed761aa4d095d4a19be2f70626541e5caab85038b03a6
+  - path: converted-md/engg-economics-lecture-payback-npv-and-irr-sep-2025.md
+    role: teaching
+    event: ANALOGUE
+    sha256: a933776831b2b5c9b790639508cb289e76461726d8496a0b694fb8a41ef309b6
